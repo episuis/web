@@ -575,3 +575,13 @@ button, input, textarea, select { font: inherit; }
   .nav a { padding: 8px 4px; }
   .menu-toggle { display: inline-flex; }
 }
+
+/* Ecosystem: four aligned editorial rows, no change to global layout. */
+.rich-copy .ecosystem-list{list-style:none;padding:0;margin:24px 0 0}
+.ecosystem-list .ecosystem-item{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line)}
+.ecosystem-list .ecosystem-item:first-child{padding-top:6px}
+.ecosystem-list .ecosystem-item:last-child{border-bottom:0;padding-bottom:4px}
+.ecosystem-icon{width:48px;height:48px;display:grid;place-items:center;color:var(--green-2);background:var(--green-soft);border-radius:12px}
+.rich-copy .ecosystem-item h3{font-size:1.1rem;line-height:1.35;margin:0 0 5px;color:var(--ink)}
+.rich-copy .ecosystem-item p{margin:0;font-size:1.02rem;line-height:1.65}
+@media(max-width:680px){.ecosystem-list .ecosystem-item{grid-template-columns:40px minmax(0,1fr);gap:12px;padding:16px 0}.ecosystem-icon{width:40px;height:40px;border-radius:10px}.ecosystem-icon svg{width:23px;height:23px}.rich-copy .ecosystem-item p{font-size:.96rem}}

@@ -153,3 +153,5 @@ No existen pendientes de rediseño visual ni de corrección general del responsi
 
 ## Integración de SwineEpiDataMx (2026-11-26)
 El titular aprueba incorporar SwineEpiDataMx como cuarto componente sin rediseñar el sitio, en ambas lenguas. Navegación compartida en `assets/js/main.js` después de Producción; botones de Inicio y EPISUIS y enlaces de todos los footers conservan URL estática de respaldo y usan la constante `swineEpiDataMxUrl` al cargar JavaScript. URL pública actual https://swineepidatamx.pages.dev/; al aprobar dominio propio actualizar constante y enlaces HTML de respaldo. Producto en desarrollo y validación, modalidades y cotizaciones en su propia portada. No ofrecer acceso operativo ni datos. Ajuste responsive limitado al encabezado para acomodar el enlace adicional. Pendiente comprobar publicación y navegación en escritorio/móvil; no se modifica CNAME, formularios ni proyectos operativos.
+
+2026-11-26: ajuste visual puntual de Sobre/About: cuatro filas con iconos SVG integrados, CSS compartido y responsive, sin cambiar contenido sustantivo ni botones. Validación estructural de ambas lenguas realizada; revisión visual pendiente.

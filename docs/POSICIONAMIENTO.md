@@ -273,3 +273,5 @@ Hasta crear esa guía, este documento es la fuente principal para mantener consi
 
 ## 14. Actualización editorial (2026-11-26)
 Titular aprueba SwineEpiDataMx como cuarto componente. Conservar definición esencial, identidad y estructura existentes. Enlace tras Producción en navegación compartida y en footers; descripción breve en Inicio y EPISUIS, en ES/EN. No cambiar narrativa de Consultoría ni formularios de Contacto. URL provisional de producto https://swineepidatamx.pages.dev/. No modificar dominio ni publicar precios; estado de desarrollo explícito. Ver README para mantenimiento.
+
+2026-11-26: tras revisión visual del titular, la sección Ecosistema EPISUIS de Sobre/About utiliza cuatro filas con pictogramas vectoriales locales (usuarios, vigilancia, libreta y base de datos), encabezado independiente y descripción, separadores suaves y adaptación móvil. Se conservan textos, orden, enlaces, estado de desarrollo de SwineEpiDataMx e identidad visual. Sin dependencias ni cambios de otras páginas. Pendiente verificación visual en navegador.
