@@ -20,7 +20,7 @@ EPISUIS es una firma técnica especializada en sistemas de producción porcina q
 
 Trabaja sobre problemas que pueden presentarse a distintas escalas, desde una unidad de producción hasta grupos de granjas, redes productivas, organizaciones de productores, regiones o proyectos de mayor alcance. La información puede utilizarse para orientar estrategias sanitarias y de vacunación, fortalecer programas de bioseguridad y vigilancia, interpretar resultados diagnósticos, identificar factores de riesgo, evaluar el desempeño productivo, caracterizar patrones territoriales y apoyar la planeación de intervenciones colectivas.
 
-EPISUIS desarrolla esta capacidad mediante tres componentes complementarios. **La consultoría** permite abordar problemas específicos y construir soluciones de acuerdo con la pregunta y el contexto. **Vigilancia EPISUIS** proporciona infraestructura para diseñar y ejecutar proyectos epidemiológicos con seguimiento de campo, muestras, laboratorio, resultados y bases de datos estructuradas. **EPISUIS Producción** ofrece una solución para organizar información productiva, generar indicadores y facilitar el seguimiento de las unidades de producción.
+EPISUIS desarrolla esta capacidad mediante cuatro componentes complementarios. **La consultoría** permite abordar problemas específicos y construir soluciones de acuerdo con la pregunta y el contexto. **Vigilancia EPISUIS** proporciona infraestructura para diseñar y ejecutar proyectos epidemiológicos con seguimiento de campo, muestras, laboratorio, resultados y bases de datos estructuradas. **EPISUIS Producción** ofrece una solución para organizar información productiva, generar indicadores y facilitar el seguimiento de las unidades de producción. **SwineEpiDataMx** amplía el ecosistema hacia la inteligencia de datos institucional, con gestión censal, análisis territorial y exploración longitudinal.
 
 La fortaleza de EPISUIS está en conectar las diferentes etapas de un problema: comprenderlo, definir qué información se necesita, obtenerla de forma ordenada, conservar su trazabilidad, analizarla e interpretarla para convertirla en una acción, estrategia o herramienta utilizable. Esta capacidad también permite participar en proyectos colaborativos nacionales o internacionales cuando se requiere epidemiología aplicada, integración de información, vigilancia, análisis de datos o desarrollo de soluciones para sistemas de producción porcina.
 
@@ -110,6 +110,10 @@ Comunicar principalmente:
 
 **Regla de confidencialidad de producto:** no explicar públicamente la lógica interna o el principio de diseño que constituye la ventaja de facilidad de uso. La comunicación debe describir el valor que recibe el usuario, no revelar cómo se consigue internamente.
 
+### SwineEpiDataMx
+
+Plataforma de inteligencia de datos para organizaciones porcinas, orientada a la gestión censal, el análisis territorial y la exploración de información epidemiológica a través del tiempo. Producto con identidad propia respaldada por EPISUIS, en desarrollo y validación. Comunicar su utilidad para uniones, asociaciones y organizaciones; distinguirlo de la operación de proyectos de Vigilancia y de los registros productivos por granja. La portada propia presenta modalidades institucional y administrada, con cotización personalizada. No replicar planes, datos, arquitectura interna ni prometer operación remota disponible. Mantener el nombre oficial completo, sin abreviaturas conversacionales.
+
 ## 6. Arquitectura editorial del sitio
 
 Cada página principal tiene una función propia. Esta separación evita repeticiones y mantiene la navegación clara.
@@ -120,7 +124,7 @@ Debe responder rápidamente:
 
 - qué es EPISUIS;
 - qué tipo de problemas puede abordar;
-- cuáles son sus tres componentes;
+- cuáles son sus cuatro componentes;
 - en qué escalas trabaja;
 - qué tipo de decisiones o soluciones puede producir.
 
@@ -132,7 +136,7 @@ Debe responder:
 
 - quién es EPISUIS como firma;
 - cuál es su propósito y forma de trabajo;
-- cómo se relacionan brevemente Consultoría, Vigilancia y Producción;
+- cómo se relacionan brevemente Consultoría, Vigilancia, Producción y SwineEpiDataMx;
 - quién está detrás;
 - cuál es su alcance y cómo se separa del perfil académico y de Notas técnicas.
 
@@ -262,7 +266,10 @@ En una etapa posterior se añadirá una guía de redes sociales con:
 - tono por canal;
 - mensajes institucionales reutilizables;
 - banco de temas y publicaciones;
-- relación entre publicaciones científicas, proyectos, Vigilancia EPISUIS y EPISUIS Producción;
+- relación entre publicaciones científicas, proyectos, Vigilancia EPISUIS, EPISUIS Producción y SwineEpiDataMx;
 - reglas para no confundir EPISUIS con el perfil académico personal.
 
 Hasta crear esa guía, este documento es la fuente principal para mantener consistencia de marca y posicionamiento.
+
+## 14. Actualización editorial (2026-11-26)
+Titular aprueba SwineEpiDataMx como cuarto componente. Conservar definición esencial, identidad y estructura existentes. Enlace tras Producción en navegación compartida y en footers; descripción breve en Inicio y EPISUIS, en ES/EN. No cambiar narrativa de Consultoría ni formularios de Contacto. URL provisional de producto https://swineepidatamx.pages.dev/. No modificar dominio ni publicar precios; estado de desarrollo explícito. Ver README para mantenimiento.

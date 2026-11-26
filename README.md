@@ -2,7 +2,7 @@
 
 Sitio web ligero para EPISUIS, construido con HTML, CSS y JavaScript sin WordPress ni dependencias de compilación.
 
-Este repositorio es la **fuente canónica del sitio público `episuis.com.mx`**. Su función es mantener la presencia institucional y editorial de EPISUIS; no sustituye los repositorios operativos de **Vigilancia EPISUIS** ni **EPISUIS Producción**.
+Este repositorio es la **fuente canónica del sitio público `episuis.com.mx`**. Su función es mantener la presencia institucional y editorial de EPISUIS; no sustituye los repositorios operativos de **Vigilancia EPISUIS**, **EPISUIS Producción** ni **SwineEpiDataMx**.
 
 El diseño, la identidad visual, la estructura general, la iconografía actual y la experiencia responsive se consideran **consolidados**. No se contemplan cambios de identidad ni rediseños generales mientras no exista una necesidad funcional concreta.
 
@@ -14,11 +14,12 @@ Definición maestra corta:
 
 > **EPISUIS es una firma técnica especializada en sistemas de producción porcina que combina epidemiología, análisis de datos y soluciones propias para transformar información sanitaria y productiva en decisiones útiles.**
 
-La arquitectura de la oferta se comunica mediante tres componentes complementarios:
+La arquitectura de la oferta se comunica mediante cuatro componentes complementarios:
 
 1. **Consultoría** — servicio especializado construido alrededor de la pregunta y del contexto.
 2. **Vigilancia EPISUIS** — infraestructura propia para estructurar y ejecutar proyectos epidemiológicos con trazabilidad.
 3. **EPISUIS Producción** — solución propia para organizar información productiva, dar seguimiento a las unidades de producción y generar indicadores útiles.
+4. **SwineEpiDataMx** — Plataforma de inteligencia de datos para organizaciones porcinas, orientada a la gestión censal, el análisis territorial y la exploración de información epidemiológica a través del tiempo. En desarrollo y validación.
 
 La fuente de verdad editorial completa está en [`docs/POSICIONAMIENTO.md`](docs/POSICIONAMIENTO.md).
 
@@ -26,7 +27,7 @@ La fuente de verdad editorial completa está en [`docs/POSICIONAMIENTO.md`](docs
 
 La segunda pasada editorial de octubre de 2026 redujo repeticiones y asignó una función principal a cada página:
 
-- **Home (`index.html`)** — responde qué es EPISUIS, qué puede hacer por el visitante, cuáles son sus tres componentes y en qué escalas trabaja.
+- **Home (`index.html`)** — responde qué es EPISUIS, qué puede hacer por el visitante, cuáles son sus cuatro componentes y en qué escalas trabaja.
 - **EPISUIS (`sobre.html`)** — responde quién es la firma, cómo piensa, quién está detrás y cuál es su alcance institucional.
 - **Consultoría (`consultoria.html`)** — concentra capacidades, proceso de trabajo, decisiones que puede apoyar y entregables.
 - **Contacto (`contacto.html`)** — facilita la entrada sin exigir que el visitante conozca de antemano la metodología o el componente adecuado.
@@ -128,7 +129,7 @@ La URL antigua no se incluye en `sitemap.xml` y no debe reutilizarse como URL ca
 
 - No definir EPISUIS únicamente como consultoría.
 - No posicionar EPISUIS como una empresa de software; la tecnología es una capacidad aplicada al problema.
-- Mantener la consultoría como servicio, y Vigilancia EPISUIS y EPISUIS Producción como soluciones propias dentro del ecosistema.
+- Mantener la consultoría como servicio, y Vigilancia EPISUIS, EPISUIS Producción y SwineEpiDataMx como soluciones propias dentro del ecosistema.
 - EPISUIS Producción se comunica externamente como producto consolidado.
 - En EPISUIS Producción comunicar el valor para el usuario, **no revelar la lógica interna que constituye su ventaja de facilidad de uso**.
 - Mantener separados EPISUIS, el perfil académico/profesional y Notas técnicas.
@@ -149,3 +150,6 @@ Consultar [`LICENSE`](LICENSE) para el aviso de derechos aplicable al repositori
 - Revisar periódicamente si quedan otras URLs históricas indexadas y, cuando corresponda, crear puentes de migración equivalentes sin incorporarlas al sitemap.
 
 No existen pendientes de rediseño visual ni de corrección general del responsive en esta etapa.
+
+## Integración de SwineEpiDataMx (2026-11-26)
+El titular aprueba incorporar SwineEpiDataMx como cuarto componente sin rediseñar el sitio, en ambas lenguas. Navegación compartida en `assets/js/main.js` después de Producción; botones de Inicio y EPISUIS y enlaces de todos los footers conservan URL estática de respaldo y usan la constante `swineEpiDataMxUrl` al cargar JavaScript. URL pública actual https://swineepidatamx.pages.dev/; al aprobar dominio propio actualizar constante y enlaces HTML de respaldo. Producto en desarrollo y validación, modalidades y cotizaciones en su propia portada. No ofrecer acceso operativo ni datos. Ajuste responsive limitado al encabezado para acomodar el enlace adicional. Pendiente comprobar publicación y navegación en escritorio/móvil; no se modifica CNAME, formularios ni proyectos operativos.

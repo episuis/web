@@ -564,3 +564,14 @@ button, input, textarea, select { font: inherit; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-links { justify-content:flex-start; }
 }
+
+/* Fourth offer: allow the existing menu to accommodate the longer product name. */
+@media (min-width: 1151px) { .nav { gap: clamp(14px, 1.65vw, 22px); } .nav a { white-space: nowrap; } }
+@media (max-width: 1150px) {
+  .header-inner { grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; }
+  .header-actions { grid-column: 3; justify-self: end; }
+  .nav { position: absolute; inset: 100% 16px auto 16px; display: none; flex-direction: column; align-items: stretch; gap: 8px; padding: 18px; background: var(--paper); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); max-height: 65vh; overflow-y: auto; }
+  .nav.is-open { display: flex; }
+  .nav a { padding: 8px 4px; }
+  .menu-toggle { display: inline-flex; }
+}

@@ -1,6 +1,9 @@
 (() => {
   const toggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.nav');
+  // Canonical public product URL; change here when a custom domain is approved.
+  const swineEpiDataMxUrl = 'https://swineepidatamx.pages.dev/';
+  document.querySelectorAll('[data-swineepidata-link]').forEach(a => { a.href = swineEpiDataMxUrl; });
 
   // EPISUIS applications: keep these external accesses next to Technical Notes
   // without duplicating the same navigation edit across every static page.
@@ -31,6 +34,19 @@
         produccionLink.dataset.produccionLink = '';
         produccionLink.textContent = document.documentElement.lang.startsWith('en') ? 'Production ↗' : 'Producción ↗';
         insertAfter.insertAdjacentElement('afterend', produccionLink);
+        insertAfter = produccionLink;
+      } else {
+        insertAfter = nav.querySelector('[data-produccion-link]');
+      }
+
+      if (!nav.querySelector('[data-swineepidata-link]')) {
+        const dataLink = document.createElement('a');
+        dataLink.href = swineEpiDataMxUrl;
+        dataLink.target = '_blank';
+        dataLink.rel = 'noopener';
+        dataLink.dataset.swineepidataLink = '';
+        dataLink.textContent = 'SwineEpiDataMx ↗';
+        insertAfter.insertAdjacentElement('afterend', dataLink);
       }
     }
   }
