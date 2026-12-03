@@ -2,7 +2,7 @@
 
 Sitio web ligero para EPISUIS, construido con HTML, CSS y JavaScript sin WordPress ni dependencias de compilación.
 
-Este repositorio es la **fuente canónica del sitio público `episuis.com.mx`**. Su función es mantener la presencia institucional y editorial de EPISUIS; no sustituye los repositorios operativos de **Vigilancia EPISUIS**, **EPISUIS Producción** ni **SwineEpiDataMx**.
+Este repositorio es la **fuente canónica del sitio público `episuis.com.mx`**. Su función es mantener la presencia empresarial y editorial de EPISUIS; no sustituye los repositorios operativos de **Vigilancia EPISUIS**, **EPISUIS Producción** ni **SwineEpiDataMx**.
 
 El diseño, la identidad visual, la estructura general, la iconografía actual y la experiencia responsive se consideran **consolidados**. No se contemplan cambios de identidad ni rediseños generales mientras no exista una necesidad funcional concreta.
 
@@ -129,7 +129,7 @@ La URL antigua no se incluye en `sitemap.xml` y no debe reutilizarse como URL ca
 
 - No definir EPISUIS únicamente como consultoría.
 - No posicionar EPISUIS como una empresa de software; la tecnología es una capacidad aplicada al problema.
-- Mantener la consultoría como servicio, y Vigilancia EPISUIS, EPISUIS Producción y SwineEpiDataMx como soluciones propias dentro del ecosistema.
+- Mantener la consultoría como servicio, y Vigilancia EPISUIS, EPISUIS Producción y SwineEpiDataMx como soluciones propias visibles en el sitio. EPISUIS Analítica forma parte de la familia empresarial como suite científica privada de operación interna y no debe presentarse como plataforma pública o producto comercial disponible sin decisión expresa. SwineEpiDataMx conserva su identidad y su infraestructura separada; pertenecer a EPISUIS no autoriza el uso comercial de datos privados. No cambiar navegación ni diseño por esta precisión documental.
 - EPISUIS Producción se comunica externamente como producto consolidado.
 - En EPISUIS Producción comunicar el valor para el usuario, **no revelar la lógica interna que constituye su ventaja de facilidad de uso**.
 - Mantener separados EPISUIS, el perfil académico/profesional y Notas técnicas.
