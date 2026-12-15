@@ -103,7 +103,7 @@ La actualización editorial y SEO de octubre de 2026 incorporó:
 - sitemap bilingüe actualizado con `lastmod`;
 - datos estructurados `Organization` + `WebSite` en Home;
 - datos estructurados `Service` en Consultoría;
-- actualización de footers para representar Consultoría, Vigilancia y Producción;
+- actualización de footers para representar Consultoría, Vigilancia, Producción y SwineEpiDataMx;
 - posicionamiento semántico alrededor de epidemiología porcina, salud porcina, vigilancia epidemiológica, riesgo, bioseguridad, epidemiología molecular, producción porcina y análisis de datos, sin relleno artificial de palabras clave.
 
 No se utiliza `meta keywords`.
@@ -155,3 +155,42 @@ No existen pendientes de rediseño visual ni de corrección general del responsi
 El titular aprueba incorporar SwineEpiDataMx como cuarto componente sin rediseñar el sitio, en ambas lenguas. Navegación compartida en `assets/js/main.js` después de Producción; botones de Inicio y EPISUIS y enlaces de todos los footers conservan URL estática de respaldo y usan la constante `swineEpiDataMxUrl` al cargar JavaScript. URL pública actual https://swineepidatamx.pages.dev/; al aprobar dominio propio actualizar constante y enlaces HTML de respaldo. Producto en desarrollo y validación, modalidades y cotizaciones en su propia portada. No ofrecer acceso operativo ni datos. Ajuste responsive limitado al encabezado para acomodar el enlace adicional. Pendiente comprobar publicación y navegación en escritorio/móvil; no se modifica CNAME, formularios ni proyectos operativos.
 
 2026-11-26: ajuste visual puntual de Sobre/About: cuatro filas con iconos SVG integrados, CSS compartido y responsive, sin cambiar contenido sustantivo ni botones. Validación estructural de ambas lenguas realizada; revisión visual pendiente.
+
+
+## Auditoría puntual de publicación y consistencia — 2026-12-15
+
+Se realizó una auditoría específica por una discrepancia observada entre una copia pública indexada de `episuis.com.mx` y el estado canónico del repositorio.
+
+### Publicación de SwineEpiDataMx
+
+- `main` contiene SwineEpiDataMx como cuarto componente en `index.html` y `sobre.html`, además de enlaces de respaldo en footers y botones.
+- `assets/js/main.js` mantiene la URL pública canónica de SwineEpiDataMx e incorpora dinámicamente el acceso después de Producción en la navegación compartida.
+- El commit `240714349f3a6d3ae87ce2966b3866ebe5104980`, que integró SwineEpiDataMx al sitio bilingüe, fue publicado correctamente por GitHub Pages el 2026-11-26 (workflow run `45883838374`, conclusión `success`).
+- El último despliegue comprobado de `main`, commit `ddd21b71186d90211197ccec093b13063f1ce8b2`, fue publicado correctamente por GitHub Pages el 2026-12-03 (workflow run `47170677454`, conclusión `success`; pasos de build y deploy completados correctamente).
+- Una copia indexada externa consultada el 2026-12-15 todavía mostraba la versión previa de tres componentes. Esa diferencia se interpreta como rezago de caché/indexación externa y no como evidencia de un despliegue fallido, porque los despliegues posteriores a la integración están confirmados como exitosos.
+- No se modificó código por este hallazgo.
+
+### Navegación y responsive
+
+Se revisó la lógica del DOM y las reglas responsive vigentes:
+
+- en escritorio amplio (más de 1150 px), la navegación permanece visible y admite los accesos dinámicos a Vigilancia, Producción y SwineEpiDataMx;
+- hasta 1150 px, la navegación pasa al menú desplegable existente; los enlaces dinámicos permanecen dentro del mismo elemento `.nav` y, por tanto, se muestran al abrir el menú;
+- en móvil (hasta 680 px), el ecosistema de cuatro componentes se apila mediante las reglas existentes y no requiere una estructura distinta;
+- no se detectó una condición de código que excluya SwineEpiDataMx por tamaño de pantalla.
+
+Esta comprobación es estructural y de despliegue. No introduce cambios visuales, de paleta, identidad o navegación.
+
+### Formulario de contacto
+
+- `data-endpoint=""` es intencional y no representa un formulario roto.
+- Cuando no hay endpoint, `assets/js/main.js` construye un enlace `mailto:episuis@gmail.com` con asunto y cuerpo codificados a partir de los campos del formulario.
+- La interfaz en español e inglés informa expresamente bajo el botón que se preparará un correo en la aplicación de correo del visitante.
+- Se validó la generación del `mailto:` con caracteres acentuados, correo, ámbito y texto libre; la codificación conserva los campos correctamente.
+- No se añadieron servicios externos, servidores, dependencias ni cambios de comportamiento.
+
+### Infraestructura aclarada
+
+El portal principal `episuis.com.mx` se publica mediante **GitHub Pages**, no mediante Cloudflare Pages. La relación vigente es `episuis/web → GitHub Pages → episuis.com.mx`. Algunas soluciones del ecosistema sí utilizan Cloudflare Pages o Workers, pero esa infraestructura es independiente del portal principal.
+
+**Resultado de auditoría:** no se identificó una discrepancia funcional que requiera corrección de código. Se mantiene el sitio sin cambios funcionales y se cierra el pendiente de comprobación de publicación asociado a la integración de SwineEpiDataMx.
